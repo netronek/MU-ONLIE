@@ -1,0 +1,17 @@
+{
+  "version": "SHARDS_TEST_01",
+  "models": 9,
+  "mesh_count": 2,
+  "disconnected_shards": 3,
+  "core": "icosahedron",
+  "triangles_per_model": 42,
+  "closed_components": 4,
+  "finite_vertices_unit_normals_valid_indices": true,
+  "original_skeleton_animation_preserved": true,
+  "textures": 6,
+  "main_premium_changed": false,
+  "tooltip_changed": false,
+  "server_changed": false,
+  "halo_or_orbit_animation_added": false,
+  "game_test": "pending"
+}

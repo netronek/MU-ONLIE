@@ -1,0 +1,41 @@
+﻿ATERNIX MU - TRI KRYSTALOVE ULOMKY A SVETLE JADRO - TEST 01
+
+JEN NA DOMACIM PC, HRA MUSI BYT ZAVRENA.
+Balicek navazuje na drive nainstalovany COLORS_TEST_01.
+
+1. Rozbal ZIP.
+2. Otevri slozku client.
+3. Jeji slozku Data zkopiruj do korene hry vedle main.exe.
+4. Povol slouceni slozek a nahrazeni modelu.
+5. Spust primo main.exe, bez launcheru.
+
+Nova varianta 3 ze sady s pulmesicem, prstencem a tremi ulomky:
+tri samostatne krystalove ulomky kolem maleho svetleho jadra.
+Bez symbolu zbrani, brneni nebo kridel.
+B zelena, A modra, S cervena, X fialova, Wings zlata.
+Setove a zbranove kameny pouzivaji stejny tvar; rozlisi je nazev/tooltip.
+
+Jde o staticky model. Balicek nepridava obihani, castice ani vnejsi halo.
+Jas jadra a konkretni natoceni je potreba overit primo v MU.
+Nahledy jsou z renderu vyexportovane geometrie mimo hru.
+main.premium, tooltipy, ceny, pravidla pouziti a server se nemeni.
+
+NAVRAT K PREDCHOZIM SYMBOLUM (TEST 02):
+Zavri hru. Ze slozky VRATIT-PREDCHOZI-VZHLED zkopiruj Data do korene hry
+a povol nahrazeni modelu. Predchozi textury musi zustat v Data\Item,
+instalace teto verze je nemaze.
+
+TESTOVACI DROP PRIKAZY:
+Set B:    /drop 14 253 0 0 0 0 0
+Set A:    /drop 14 254 0 0 0 0 0
+Set S:    /drop 14 255 0 0 0 0 0
+Set X:    /drop 14 256 0 0 0 0 0
+Wings:    /drop 14 257 0 0 0 0 0
+Weapon B: /drop 14 258 0 0 0 0 0
+Weapon A: /drop 14 259 0 0 0 0 0
+Weapon S: /drop 14 261 0 0 0 0 0
+Weapon X: /drop 14 262 0 0 0 0 0
+
+Overeno offline: vsech 9 BMD v10, dva meshe/model, platne rozsahy
+indexu, jednotkove normaly, uzavrenost vsech ctyr casti, puvodni
+kostra/animace a cteni vsech 6 OZJ textur. Test ve hre ceka.
