@@ -1,0 +1,62 @@
+{
+  "models": 9,
+  "textures": 9,
+  "format": "BMD v10 / OZJ JPEG 256x256",
+  "triangles_per_model": 160,
+  "vertices_per_model": 480,
+  "closed_manifold": true,
+  "finite_vertices_unit_normals_valid_indices": true,
+  "original_skeleton_animation_preserved": true,
+  "main_premium_change": false,
+  "tooltip_change": false,
+  "server_change": false,
+  "requires": "Previously installed COLORS_TEST_01, model names ATJewel* / ATWeapon*",
+  "game_test": "pending",
+  "items": [
+    {
+      "model": "ATJewelB",
+      "texture": "asb02.OZJ",
+      "item": 7421
+    },
+    {
+      "model": "ATJewelA",
+      "texture": "asa02.OZJ",
+      "item": 7422
+    },
+    {
+      "model": "ATJewelS",
+      "texture": "ass02.OZJ",
+      "item": 7423
+    },
+    {
+      "model": "ATJewelX",
+      "texture": "asx02.OZJ",
+      "item": 7424
+    },
+    {
+      "model": "ATWeaponB",
+      "texture": "awb02.OZJ",
+      "item": 7426
+    },
+    {
+      "model": "ATWeaponA",
+      "texture": "awa02.OZJ",
+      "item": 7427
+    },
+    {
+      "model": "ATWeaponS",
+      "texture": "aws02.OZJ",
+      "item": 7429
+    },
+    {
+      "model": "ATWeaponX",
+      "texture": "awx02.OZJ",
+      "item": 7430
+    },
+    {
+      "model": "ATJewelW",
+      "texture": "aww02.OZJ",
+      "item": 7425
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+﻿ATERNIX MU - SYMBOLY SET / WEAPON / WINGS - TEST 01
+
+Instalace JEN NA DOMACIM PC. Hra musi byt uplne zavrena.
+Tento balicek navazuje na uz nainstalovany COLORS_TEST_01.
+
+1. Rozbal ZIP.
+2. Otevri uvnitr slozku client.
+3. Slozku Data z ni zkopiruj do sve slozky AternixMU, kde je main.exe.
+4. Povol slouceni slozek a nahrazeni deviti ATJewel/ATWeapon BMD modelu.
+5. Spust hru primo pres main.exe, bez launcheru.
+
+Hra si ponecha soucasny main.premium i tooltipy.
+Serverove soubory, ceny a pravidla pouziti se nemeni.
+Instaluje se 9 modelu a 9 novych textur.
+Sety maji brneni, zbrane mec a Wings stribrna kridla.
+B zelena / A modra / S cervena / X fialova / Wings zlata.
+
+NAVRAT K PREDCHOZIM BAREVNYM DIAMANTUM:
+Zavri hru. Ze slozky VRATIT-BAREVNE-KAMENY zkopiruj Data do korene hry
+a povol nahrazeni deviti modelu. Nove symbolove textury pak nejsou pouzivane.
+
+TESTOVACI DROP PRIKAZY (level kamene vzdy 0):
+Set B:      /drop 14 253 0 0 0 0 0
+Set A:      /drop 14 254 0 0 0 0 0
+Set S:      /drop 14 255 0 0 0 0 0
+Set X:      /drop 14 256 0 0 0 0 0
+Wings:      /drop 14 257 0 0 0 0 0
+Weapon B:   /drop 14 258 0 0 0 0 0
+Weapon A:   /drop 14 259 0 0 0 0 0
+Weapon S:   /drop 14 261 0 0 0 0 0
+Weapon X:   /drop 14 262 0 0 0 0 0
+
+Overeno offline: format BMD v10, pocet a rozsah vsech indexu,
+jednotkove normaly, uzavreny 3D povrch a cteni vsech OZJ textur.
+Nahled preview-actual-models.png je render skutecne exportovane geometrie
+a textur mimo hru. MU muze pouzit jine svetlo a natoceni; test ve hre ceka.
+Pripadnou otocenou texturu nebo spatnou velikost doladime podle screenshotu.
