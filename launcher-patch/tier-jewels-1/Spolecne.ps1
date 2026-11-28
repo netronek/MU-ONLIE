@@ -35,7 +35,11 @@ function Write-JsonAtomic([string]$Path, $Object) {
     try {
         $utf8 = New-Object System.Text.UTF8Encoding($false)
         [IO.File]::WriteAllText($tmp, ($Object | ConvertTo-Json -Depth 30), $utf8)
-        if (Test-Path -LiteralPath $Path) { [IO.File]::Replace($tmp, $Path, $null) } else { [IO.File]::Move($tmp, $Path) }
+        if (Test-Path -LiteralPath $Path) {
+            $swapBackup = $Path + '.' + [guid]::NewGuid().ToString('N') + '.swap-backup'
+            [IO.File]::Replace($tmp, $Path, $swapBackup)
+            Remove-Item -LiteralPath $swapBackup -Force -ErrorAction SilentlyContinue
+        } else { [IO.File]::Move($tmp, $Path) }
     } finally { if (Test-Path -LiteralPath $tmp) { Remove-Item -LiteralPath $tmp -Force } }
 }
 function Copy-Atomic([string]$Source, [string]$Target) {
@@ -44,7 +48,11 @@ function Copy-Atomic([string]$Source, [string]$Target) {
     $tmp = $Target + '.' + [guid]::NewGuid().ToString('N') + '.tmp'
     try {
         [IO.File]::Copy($Source, $tmp, $false)
-        if (Test-Path -LiteralPath $Target) { [IO.File]::Replace($tmp, $Target, $null) } else { [IO.File]::Move($tmp, $Target) }
+        if (Test-Path -LiteralPath $Target) {
+            $swapBackup = $Target + '.' + [guid]::NewGuid().ToString('N') + '.swap-backup'
+            [IO.File]::Replace($tmp, $Target, $swapBackup)
+            Remove-Item -LiteralPath $swapBackup -Force -ErrorAction SilentlyContinue
+        } else { [IO.File]::Move($tmp, $Target) }
     } finally { if (Test-Path -LiteralPath $tmp) { Remove-Item -LiteralPath $tmp -Force } }
 }
 function Get-Package {
