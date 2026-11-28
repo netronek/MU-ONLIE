@@ -1,0 +1,131 @@
+{
+  "files": [
+    {
+      "path": "aternix-update-test.txt",
+      "sha256": "285176268d029f54bb0066a68c99754a60043f763ac5a98e481c5c7a924a8c08",
+      "size": 32
+    },
+    {
+      "path": "Data/Local/Eng/movereq_eng.bmd",
+      "sha256": "7e2fc9e65ede3e3691096ddb4735638dc11dae9a2aa0d8e302850883751fd53c",
+      "size": 3364
+    },
+    {
+      "path": "Data/Custom/Interface/Loading/Back01.ozj",
+      "size": 589731,
+      "sha256": "c7d8067620022708c6bf6b301a6fbcef94bc322656e3520fa0c763df234275e6"
+    },
+    {
+      "path": "Data/Custom/Interface/Loading/Back02.ozj",
+      "size": 553499,
+      "sha256": "0af215cae84f6f7a4fab5a269d4bc73684b14c94afa4c7801400dba575c8b019"
+    },
+    {
+      "path": "Data/Custom/Interface/Loading/Back03.ozj",
+      "size": 589731,
+      "sha256": "c7d8067620022708c6bf6b301a6fbcef94bc322656e3520fa0c763df234275e6"
+    },
+    {
+      "path": "Data/Custom/Interface/Loading/Back04.ozj",
+      "size": 553499,
+      "sha256": "0af215cae84f6f7a4fab5a269d4bc73684b14c94afa4c7801400dba575c8b019"
+    },
+    {
+      "path": "Data/Custom/Interface/Loading/Back05.ozj",
+      "size": 589731,
+      "sha256": "c7d8067620022708c6bf6b301a6fbcef94bc322656e3520fa0c763df234275e6"
+    },
+    {
+      "path": "Data/Custom/Interface/Loading/Back06.ozj",
+      "size": 553499,
+      "sha256": "0af215cae84f6f7a4fab5a269d4bc73684b14c94afa4c7801400dba575c8b019"
+    },
+    {
+      "path": "main.premium",
+      "size": 3080544,
+      "sha256": "9c8015815af9413d739bdeff5341e764855e019d21d8e51525168370efb87329"
+    },
+    {
+      "path": "Data/Item/ATJewelA.bmd",
+      "size": 9554,
+      "sha256": "0e8c376ff7c60fea80b19dc2dd9abf2b7d72ff764b761a8c7e43d2c14906ab74"
+    },
+    {
+      "path": "Data/Item/ATJewelB.bmd",
+      "size": 9554,
+      "sha256": "f51bb9dd6baba42a8c5dc5c15a8f501c976da42c7217a6423c5dafdf45597302"
+    },
+    {
+      "path": "Data/Item/ATJewelS.bmd",
+      "size": 9554,
+      "sha256": "88d2ff3963ac7180280b0ccf484a0aa28870c35cb375a618c83a6ab9db600acf"
+    },
+    {
+      "path": "Data/Item/ATJewelW.bmd",
+      "size": 9554,
+      "sha256": "8259795b442ff2dc04a48d01bf61eda70a64db804fe4e6fc547ff38db2b97d2a"
+    },
+    {
+      "path": "Data/Item/ATJewelX.bmd",
+      "size": 9554,
+      "sha256": "7e0bfca426df78b75eb4454f796f9dd1c65d7e3b6121baab7bf5af8557e72a20"
+    },
+    {
+      "path": "Data/Item/ATWeaponA.bmd",
+      "size": 9554,
+      "sha256": "f4ae06cd00f1dc9b3bc37b2d4cb59ea15cc742a5a3ededeaa17ec162cdb0468c"
+    },
+    {
+      "path": "Data/Item/ATWeaponB.bmd",
+      "size": 9554,
+      "sha256": "4e607d45998e661247032dc5b0c677bc397b7a4a37d39cd3843a7b8cff607179"
+    },
+    {
+      "path": "Data/Item/ATWeaponS.bmd",
+      "size": 9554,
+      "sha256": "bac90ed55c3c6fbd8fbab01fcce355ae45823ff1c779167c3eaeea0981c5961e"
+    },
+    {
+      "path": "Data/Item/ATWeaponX.bmd",
+      "size": 9554,
+      "sha256": "0112946f3b9057dd2e6f9ea6fb85e778d2869521a53c5248abbdbb80c233d720"
+    },
+    {
+      "path": "Data/Item/dc3a.OZJ",
+      "size": 657,
+      "sha256": "f5cc6b41187ffc9a06b8bdd0e900ff8396178daffd89dd24d3012bba9d88d27c"
+    },
+    {
+      "path": "Data/Item/dc3b.OZJ",
+      "size": 643,
+      "sha256": "4b63fd53451ef6741377d4446ec2cfb724fd20182eacbc3539ee8abd084e1226"
+    },
+    {
+      "path": "Data/Item/dc3s.OZJ",
+      "size": 635,
+      "sha256": "8e588e32c5c81ffb47442d9d3474d870218a50e36e42a2ac05c60c88e7de1cb9"
+    },
+    {
+      "path": "Data/Item/dc3w.OZJ",
+      "size": 629,
+      "sha256": "1991c74db06d6f5e60098008cc13c7d774bfb435e155b246f98375797c18df23"
+    },
+    {
+      "path": "Data/Item/dc3x.OZJ",
+      "size": 634,
+      "sha256": "8b9a3fc9258ff6dd10601625dc341526bc5a9eb91f2d826a1bc461596e7ca05f"
+    },
+    {
+      "path": "Data/Local/Eng/item_eng.bmd",
+      "size": 688132,
+      "sha256": "152190d45f4a0335c631e47cc85a332b9e685f41e32cb2fc53158a79b71f2abf"
+    },
+    {
+      "path": "Data/Local/Eng/itemtooltip_eng.bmd",
+      "size": 1015812,
+      "sha256": "9867c6aeb7fb5bc092c3b38b61d084caa1d91c0d93809e5c93e485e4fe3f8303"
+    }
+  ],
+  "version": "tier-jewels-1",
+  "ready": true
+}

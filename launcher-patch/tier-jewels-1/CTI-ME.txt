@@ -1,0 +1,71 @@
+﻿ATERNIX MU - LAUNCHER PATCH tier-jewels-1
+
+OBSAH
+17 klientskych souboru: aktualni main.premium, item_eng.bmd,
+itemtooltip_eng.bmd, 9 modelu a 5 textur klasickych krystalu varianty 3.
+Zadny zkusebni svetelny efekt. Zadna zmena EXE/DLL, serveru ani XShopu.
+
+NA SERVERU
+1. Rozbal tento balicek do C:\Tools\AternixTierJewelsPatch01.
+   Uvnitr teto slozky musi byt Pripravit.ps1, Aktivovat.ps1, Spolecne.ps1
+   a slozka files.
+2. Otevri Windows PowerShell jako spravce.
+3. Spust:
+
+Get-ChildItem -LiteralPath 'C:\Tools\AternixTierJewelsPatch01' -Filter '*.ps1' | Unblock-File
+& 'C:\Tools\AternixTierJewelsPatch01\Pripravit.ps1'
+
+4. Po zelenem PRIPRAVENO spust:
+
+& 'C:\Tools\AternixTierJewelsPatch01\Aktivovat.ps1'
+
+5. Musi se ukazat PATCH AKTIVNI: tier-jewels-1.
+   GameServer se nerestartuje ani nereloaduje.
+
+CO SKRIPTY DELAJI
+Priprava nacte skutecny aktualni C:\AternixUpdates\manifest.json.
+Overi vsechny jeho soubory, odmitne neznamou novejsi verzi cilovych souboru,
+zachova vsechny ostatni polozky a metadata a slouci novych 17 payloadu.
+Pri poslednim znamem manifestu rank-info-1 s 9 polozkami jich bude 25.
+Manifest.PREVIEW.json je pouze nahled pro tuto znamou vychozi verzi.
+Skript tento nahled nepouziva jako nahradu skutecneho aktualniho manifestu.
+
+Zalohy manifestu i vsech prepisovanych souboru vytvori mimo IIS:
+C:\Tools\AternixPatchBackups\tier-jewels-...
+Priprava uklada payloady jen do docasne staging slozky v IIS files.
+Aktivni soubory a manifest pri priprave nemeni, web.config nemeni.
+
+Aktivace nejdrive stahne a overi vsechny budouci soubory pres HTTPS.
+Nove soubory overuje ze staging URL, ostatni z jejich soucasnych URL.
+Pri samotnem prepnuti kratce nastavi ready=false, aby nove aktualizace
+nezacinaly behem vymeny. Pak prehodi soubory a novy manifest s ready=true.
+Kazdy soubor a manifest prepisuje atomicky pres docasny soubor.
+Pokud vymena selze, pokusi se obnovit predchozi payloady i manifest.
+Pri chybe posli vystup; manifest rucne neprepisuj.
+
+NA DOMACIM PC
+Zavri hru a tentokrat spust LAUNCHER. Ten ma stahnout patch.
+Over pripojeni, nazvy a popisky kamenu i jejich aktualni vzhled.
+Over zachovani opravy map, loadings a panelu rank/info.
+Druha kontrola aktualizaci ma hlasit 0 zmenenych souboru.
+Pokud uz mas doma stejne soubory z manualniho testu, muze launcher
+stahnout 0 souboru uz poprve. Rozhoduji shodne kontrolni soucty.
+
+NAVRAT NA SERVERU
+Ze stejne slozky balicku spust v PowerShellu jako spravce:
+
+& 'C:\Tools\AternixTierJewelsPatch01\Obnovit.ps1'
+
+Obnovi odpovidajici puvodni manifest a payloady ze spolecne zalohy.
+Nove soubory, ktere predtim neexistovaly, odstrani. Pozdejsi nezname
+upravy odmitne prepsat. Pak hraci znovu spusti launcher.
+Slozku balicku i stav.json proto po aktivaci ponech.
+
+OVERENI
+Offline overeno: vsech 17 SHA256/velikosti, vazby 9 modelu na textury,
+oba BMD kontrolni soucty, zachovani 8 nesouvisejicich polozek puvodniho
+manifestu, zachovani dalsich polozek/metadat pri slouceni a odmitnuti
+neznameho main.premium nebo duplicitnich cest.
+PowerShell skripty byly staticky zkontrolovany; v Linux pracovisti nebylo
+mozne spustit Windows PowerShell. Jejich kontrola na serveru a HTTPS test
+jsou soucasti Pripravit.ps1 a Aktivovat.ps1. Patch zatim neni na IIS aktivni.

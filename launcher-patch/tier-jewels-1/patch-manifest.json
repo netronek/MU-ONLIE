@@ -1,0 +1,176 @@
+{
+  "version": "tier-jewels-1",
+  "files": [
+    {
+      "path": "Data/Item/ATJewelA.bmd",
+      "size": 9554,
+      "sha256": "0e8c376ff7c60fea80b19dc2dd9abf2b7d72ff764b761a8c7e43d2c14906ab74"
+    },
+    {
+      "path": "Data/Item/ATJewelB.bmd",
+      "size": 9554,
+      "sha256": "f51bb9dd6baba42a8c5dc5c15a8f501c976da42c7217a6423c5dafdf45597302"
+    },
+    {
+      "path": "Data/Item/ATJewelS.bmd",
+      "size": 9554,
+      "sha256": "88d2ff3963ac7180280b0ccf484a0aa28870c35cb375a618c83a6ab9db600acf"
+    },
+    {
+      "path": "Data/Item/ATJewelW.bmd",
+      "size": 9554,
+      "sha256": "8259795b442ff2dc04a48d01bf61eda70a64db804fe4e6fc547ff38db2b97d2a"
+    },
+    {
+      "path": "Data/Item/ATJewelX.bmd",
+      "size": 9554,
+      "sha256": "7e0bfca426df78b75eb4454f796f9dd1c65d7e3b6121baab7bf5af8557e72a20"
+    },
+    {
+      "path": "Data/Item/ATWeaponA.bmd",
+      "size": 9554,
+      "sha256": "f4ae06cd00f1dc9b3bc37b2d4cb59ea15cc742a5a3ededeaa17ec162cdb0468c"
+    },
+    {
+      "path": "Data/Item/ATWeaponB.bmd",
+      "size": 9554,
+      "sha256": "4e607d45998e661247032dc5b0c677bc397b7a4a37d39cd3843a7b8cff607179"
+    },
+    {
+      "path": "Data/Item/ATWeaponS.bmd",
+      "size": 9554,
+      "sha256": "bac90ed55c3c6fbd8fbab01fcce355ae45823ff1c779167c3eaeea0981c5961e"
+    },
+    {
+      "path": "Data/Item/ATWeaponX.bmd",
+      "size": 9554,
+      "sha256": "0112946f3b9057dd2e6f9ea6fb85e778d2869521a53c5248abbdbb80c233d720"
+    },
+    {
+      "path": "Data/Item/dc3a.OZJ",
+      "size": 657,
+      "sha256": "f5cc6b41187ffc9a06b8bdd0e900ff8396178daffd89dd24d3012bba9d88d27c"
+    },
+    {
+      "path": "Data/Item/dc3b.OZJ",
+      "size": 643,
+      "sha256": "4b63fd53451ef6741377d4446ec2cfb724fd20182eacbc3539ee8abd084e1226"
+    },
+    {
+      "path": "Data/Item/dc3s.OZJ",
+      "size": 635,
+      "sha256": "8e588e32c5c81ffb47442d9d3474d870218a50e36e42a2ac05c60c88e7de1cb9"
+    },
+    {
+      "path": "Data/Item/dc3w.OZJ",
+      "size": 629,
+      "sha256": "1991c74db06d6f5e60098008cc13c7d774bfb435e155b246f98375797c18df23"
+    },
+    {
+      "path": "Data/Item/dc3x.OZJ",
+      "size": 634,
+      "sha256": "8b9a3fc9258ff6dd10601625dc341526bc5a9eb91f2d826a1bc461596e7ca05f"
+    },
+    {
+      "path": "Data/Local/Eng/item_eng.bmd",
+      "size": 688132,
+      "sha256": "152190d45f4a0335c631e47cc85a332b9e685f41e32cb2fc53158a79b71f2abf"
+    },
+    {
+      "path": "Data/Local/Eng/itemtooltip_eng.bmd",
+      "size": 1015812,
+      "sha256": "9867c6aeb7fb5bc092c3b38b61d084caa1d91c0d93809e5c93e485e4fe3f8303"
+    },
+    {
+      "path": "main.premium",
+      "size": 3080544,
+      "sha256": "9c8015815af9413d739bdeff5341e764855e019d21d8e51525168370efb87329"
+    }
+  ],
+  "allowedPreviousHashes": {
+    "Data/Item/ATJewelA.bmd": [
+      "0e8c376ff7c60fea80b19dc2dd9abf2b7d72ff764b761a8c7e43d2c14906ab74",
+      "22d6021bee6ea0a018e04f92a17051fcb7e92a290536d051bf3ae0a2568805fb",
+      "391f21e729e4d4ed6f3b0ab8960bf670094f63b9ded23bcd883227b6f1f35dbf",
+      "e24cf493d515c6a49f7441406904dd10ed99b19e9bfb58ea35d4209acd8fc28a"
+    ],
+    "Data/Item/ATJewelB.bmd": [
+      "130a157812b9c316df6f7b68d5da69e8b4f44cd06b10ad8a034653039a9f0344",
+      "49db813b8448670542186f60fd029ceb8084d645cb82cfeb810d0c33e85d78f6",
+      "4ea255ed57fb024bb9df8a3f0ec9b1e6f45c6b035b8dba48d93516a662f2f8be",
+      "f51bb9dd6baba42a8c5dc5c15a8f501c976da42c7217a6423c5dafdf45597302",
+      "fb59290fd8ca57947da3ed047a3cea974581a6152a4cb89527b16a330b6218cc"
+    ],
+    "Data/Item/ATJewelS.bmd": [
+      "363b9ab08c45a08a8594aca75bc155ec57f25d30972ab62806b96b7018f5e9f2",
+      "4a37f7539864b397bff648af18756b896189f69b15f96afcbd28e8c57ea3abd0",
+      "88d2ff3963ac7180280b0ccf484a0aa28870c35cb375a618c83a6ab9db600acf",
+      "fe6538ccf497aa6ad675152dd08a665b69885669fab4b65728f0cd4f41d8b12e"
+    ],
+    "Data/Item/ATJewelW.bmd": [
+      "5dc3bf40097e669b95900dff8a2d99a432038cc8f46aebec2023fd6ccfd43df0",
+      "8259795b442ff2dc04a48d01bf61eda70a64db804fe4e6fc547ff38db2b97d2a",
+      "c4e92cdf873adc45faabad9d5c266d07507731c5b70669cd42d29914e10d9a10",
+      "cf00e63c28203bbea48557806b08b9f32a73a4ed07d8b0a90d93a22ffb3ad8cc"
+    ],
+    "Data/Item/ATJewelX.bmd": [
+      "186e2e67312db9b75ae0203be1555be402a271128eb600f68b6ba56d92ce5041",
+      "7e0bfca426df78b75eb4454f796f9dd1c65d7e3b6121baab7bf5af8557e72a20",
+      "b59f17b55f3d8b67fecd64c08f3f5f1cb061f302da78b487ab626ce2b44d3a65",
+      "ca1336f042115258b4cbc3a5e4ff58d4d4177dd2484725826b159210df030c9f"
+    ],
+    "Data/Item/ATWeaponA.bmd": [
+      "a69e68ac6f4be8cd0073daa66149467c96513e1b025283fd062319fd2e338e20",
+      "bf084b14ffe47976e95daa6d43a6d17209b548e2174072674ef8921293cf820b",
+      "dc10c0b59639a4d18ca8de92be304782c73811ac3481cdf4aeb37e549708c4df",
+      "f4ae06cd00f1dc9b3bc37b2d4cb59ea15cc742a5a3ededeaa17ec162cdb0468c"
+    ],
+    "Data/Item/ATWeaponB.bmd": [
+      "1bac7105a58434745aae6c6bfd1bc89f1655e532d3c101e3085f5c00c4ed9435",
+      "4e607d45998e661247032dc5b0c677bc397b7a4a37d39cd3843a7b8cff607179",
+      "ce29a9d5c6779b4fb7401786dc015bb33ddd2dddff937bc3d13060a4b984b8d0",
+      "f96eb21c98b782d6f1c39c72d8f2a6d9ffa1dd2700bf72d4595d8dde4b70ee76"
+    ],
+    "Data/Item/ATWeaponS.bmd": [
+      "286a1bebfc7f8c0ddb03fbbedf791ebdc9f7e08df2b5543817344a820dbca300",
+      "576bfcfa21ec879ff8203f1088555c5b6f50279b24bf34beea449aaebac7a752",
+      "92ed425715b67ebd7a16b974fe30a7bbbcc66f6ebeedcb8870d950a007335210",
+      "bac90ed55c3c6fbd8fbab01fcce355ae45823ff1c779167c3eaeea0981c5961e"
+    ],
+    "Data/Item/ATWeaponX.bmd": [
+      "0112946f3b9057dd2e6f9ea6fb85e778d2869521a53c5248abbdbb80c233d720",
+      "0a532ca84a25790f50b3e769e61a906c96c47e3d7a5b1e8286b874f2b0960de2",
+      "36bf3eaf9b812a4380e3ea51a904017a848783a9133dd193713ecbf6b15cc153",
+      "52496ca4799ec23fd9bc052a8d50bbb4e23dd81a2ea12222cca5b66ab67e6050"
+    ],
+    "Data/Item/dc3a.OZJ": [
+      "f5cc6b41187ffc9a06b8bdd0e900ff8396178daffd89dd24d3012bba9d88d27c"
+    ],
+    "Data/Item/dc3b.OZJ": [
+      "4b63fd53451ef6741377d4446ec2cfb724fd20182eacbc3539ee8abd084e1226"
+    ],
+    "Data/Item/dc3s.OZJ": [
+      "8e588e32c5c81ffb47442d9d3474d870218a50e36e42a2ac05c60c88e7de1cb9"
+    ],
+    "Data/Item/dc3w.OZJ": [
+      "1991c74db06d6f5e60098008cc13c7d774bfb435e155b246f98375797c18df23"
+    ],
+    "Data/Item/dc3x.OZJ": [
+      "8b9a3fc9258ff6dd10601625dc341526bc5a9eb91f2d826a1bc461596e7ca05f"
+    ],
+    "Data/Local/Eng/item_eng.bmd": [
+      "152190d45f4a0335c631e47cc85a332b9e685f41e32cb2fc53158a79b71f2abf",
+      "c9eb254b144baefa12c07934b9f1170bc4e60a1fccd598267025e5adaa3320ef"
+    ],
+    "Data/Local/Eng/itemtooltip_eng.bmd": [
+      "4157d579d89aacb61a450ade0c2e809d7e8eeb786c5ae40b0beb86bfb08369bc",
+      "9867c6aeb7fb5bc092c3b38b61d084caa1d91c0d93809e5c93e485e4fe3f8303"
+    ],
+    "main.premium": [
+      "12366665a7ebef8bd550c10ece406e1e8d50d812c277487b3a46560cce0be908",
+      "63c2e52d586b59241401c6d83c8fbf81e87a93083b4aef1cc823e367cce964f9",
+      "935c9699f632cbbda58ddd942094a1852c3ac21a13f1a7c278dea94a4a817390",
+      "9c8015815af9413d739bdeff5341e764855e019d21d8e51525168370efb87329"
+    ]
+  }
+}

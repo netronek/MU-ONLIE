@@ -1,0 +1,15 @@
+{
+  "payload_count": 17,
+  "known_base_manifest_count": 9,
+  "preview_manifest_count": 25,
+  "unrelated_base_entries_preserved": 8,
+  "later_unrelated_entries_and_metadata_preserved": true,
+  "reject_unknown_main_or_duplicate_paths": true,
+  "all_payload_hashes_and_sizes_verified": true,
+  "all_nine_model_texture_references_resolve": true,
+  "both_bmd_checksums_verified": true,
+  "premium_diff_from_active_rank_info": "only nine tier jewel records; all other settings unchanged",
+  "glow_test_removed": true,
+  "powershell_runtime_test": "not run: Windows PowerShell unavailable; scripts statically reviewed",
+  "server_https_and_launcher_game_test": "pending on user server"
+}
