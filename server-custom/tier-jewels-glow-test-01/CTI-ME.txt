@@ -1,0 +1,26 @@
+﻿ATERNIX - NATIVNI ZARE U SETOVEHO B KAMENE - TEST 01
+
+JEN DOMACI PC, HRA MUSI BYT ZAVRENA.
+Vyzaduje uz nainstalovany SHARDS_TEST_01 (tri ulomky a jadro).
+
+1. Zalohuj soucasny main.premium mimo slozku hry.
+2. Ze slozky client zkopiruj main.premium a Data do korene hry vedle main.exe.
+3. Povol nahrazeni. Spust primo main.exe, bez launcheru.
+4. Zkontroluj POUZE Jewel of Excellent B (setovy):
+   /drop 14 253 0 0 0 0 0
+5. Posli screenshot v inventari a pripadne i kamene na zemi.
+
+CIL TESTU:
+Zjistit, zda nativni CustomEffectStatic svetelny sprite funguje u kamenoveho
+modelu v inventari. Pouze B ma jeden zeleny efekt. Ostatni kameny se nemeni.
+Bitmapa 32002 je prevzata z existujiciho souboru efektu; novy bod
+ATGlowCore v B modelu je umisten primo do jadra mezi ulomky.
+Intenzita a velikost jsou zkusebni, funkce v inventari zatim neni potvrzena.
+Zadna DLL/EXE ani serverovy soubor se nemeni.
+
+NAVRAT:
+Zavri hru. Obsah slozky VRATIT-BEZ-ZARE zkopiruj do korene hry.
+Vrati se predchozi main.premium a B model bez efektoveho bodu.
+
+CustomEffectStatic-GENERATOR-REFERENCE.txt je pouze reference pro pozdejsi
+MAIN_INFO. Pro tento test generator nespoustej a na server nic nekopiruj.

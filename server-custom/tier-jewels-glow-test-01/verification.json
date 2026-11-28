@@ -1,0 +1,26 @@
+{
+  "version": "GLOW_TEST_01",
+  "item": 7421,
+  "bitmap": 32002,
+  "bone": 1,
+  "rgb": [
+    0.15,
+    1.0,
+    0.25
+  ],
+  "scale": 0.45,
+  "premium_record_index": 247,
+  "premium_table_offset": 523820,
+  "premium_changed_region": [
+    534688,
+    534732
+  ],
+  "base_sha256": "9c8015815af9413d739bdeff5341e764855e019d21d8e51525168370efb87329",
+  "output_sha256": "12366665a7ebef8bd550c10ece406e1e8d50d812c277487b3a46560cce0be908",
+  "all_other_premium_bytes_unchanged": true,
+  "model_changes": "added one child core bone; all mesh data and root animation unchanged",
+  "uploaded_static_rows_match_base": 247,
+  "dynamic_and_model_effects_unchanged": true,
+  "dll_or_exe_changed": false,
+  "inventory_rendering": "pending in-game test"
+}
