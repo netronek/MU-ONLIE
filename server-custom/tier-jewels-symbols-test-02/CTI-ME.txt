@@ -1,0 +1,27 @@
+﻿ATERNIX MU - JEDNODUSSI SYMBOLY - TEST 02
+
+JEN NA DOMACIM PC, SE ZAVRENOU HROU.
+1. Rozbal ZIP.
+2. Otevri client a zkopiruj jeho slozku Data do korene hry vedle main.exe.
+3. Povol slouceni slozek a nahrazeni souboru.
+4. Spust primo main.exe, bez launcheru.
+
+Tmavsi podklad, velke svetle symboly, odstranene drobne odlesky a fazety.
+Sety: brneni. Zbrane: mec. Wings: kridla.
+B zelena, A modra, S cervena, X fialova, Wings zlata.
+Textury 64x64 jsou pripravene z jednoducheho navrhu zmenseneho na 32x32.
+Geometrie zustava stejna jako SYMBOLS_TEST_01.
+main.premium, tooltipy ani server se nemeni.
+Balicek vyzaduje drive nainstalovany COLORS_TEST_01.
+
+NAVRAT K BAREVNYM DIAMANTUM:
+Zavri hru. Ze slozky VRATIT-BAREVNE-KAMENY zkopiruj Data do korene hry
+a povol nahrazeni modelu.
+
+TEST:
+Set B: /drop 14 253 0 0 0 0 0
+Weapon B: /drop 14 258 0 0 0 0 0
+Wings: /drop 14 257 0 0 0 0 0
+
+Formaty overene offline. Nahledy jsou z renderu modelu mimo MU;
+vysledek, svetlo, natoceni a citelnost je potreba overit ve hre.

@@ -1,0 +1,17 @@
+{
+  "version": "SYMBOLS_TEST_02",
+  "models_unchanged_from_test_01": true,
+  "textures": 9,
+  "texture_size": [
+    64,
+    64
+  ],
+  "pre_filtered_size": [
+    32,
+    32
+  ],
+  "ozj_wrapper_and_jpeg_decode_verified": true,
+  "main_premium_changed": false,
+  "server_changed": false,
+  "game_test": "pending"
+}
