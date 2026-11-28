@@ -1,0 +1,13 @@
+{
+  "version": "DIAMOND_V3_TEST_01",
+  "shape": "classic elongated diamond with narrow faceted middle band and sharp ridge",
+  "models": 9,
+  "textures": 5,
+  "triangles_per_model": 48,
+  "valid_mesh_indices_unit_normals_closed_surface": true,
+  "original_root_bone_and_animation_preserved": true,
+  "premium": "byte-identical to previously published COLORS_TEST_01; removes single glow test record",
+  "premium_sha256": "9c8015815af9413d739bdeff5341e764855e019d21d8e51525168370efb87329",
+  "server_and_tooltips_changed": false,
+  "game_test": "pending"
+}

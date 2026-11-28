@@ -1,0 +1,38 @@
+﻿ATERNIX - KLASICKY KRYSTAL, VARIANTA 3 - TEST 01
+
+INSTALACE JEN NA DOMACIM PC, HRA MUSI BYT ZAVRENA.
+1. Rozbal ZIP.
+2. Zalohuj svuj soucasny main.premium mimo slozku hry.
+3. Otevri slozku client v balicku.
+4. Jeji main.premium a Data zkopiruj do korene hry vedle main.exe.
+5. Povol slouceni slozek a nahrazeni souboru.
+6. Spust primo main.exe, bez launcheru.
+
+Novy vzhled: puvodni protahly kosostvercovy krystal s vyraznejsim
+brusem, stredovym pasem fazet a sytou barvou.
+B zelena, A modra, S cervena, X fialova, Wings zlata.
+Bez symbolu a ulomku. Bez pridanych casticovych svetelnych efektu.
+Setove i zbranove kameny pouzivaji tento tvar; rozlisi je jejich nazvy.
+
+main.premium je presna kopie drive publikovaneho COLORS_TEST_01.
+Tim se odstrani jediny zkusebni efekt z GLOW_TEST_01 a modely budou
+pouzivat puvodni kostru bez efektoveho bodu. Ostatni nastaveni se nemeni.
+Server, tooltipy a pravidla tieru se touto instalaci nemeni.
+
+NAVRAT K PREDCHOZIMU TESTU:
+Zavri hru a zkopiruj obsah VRATIT-PREDCHOZI-TEST do korene hry.
+Vrati se predchozi ulomkove modely a main.premium z GLOW_TEST_01.
+
+DROP:
+Set B: /drop 14 253 0 0 0 0 0
+Set A: /drop 14 254 0 0 0 0 0
+Set S: /drop 14 255 0 0 0 0 0
+Set X: /drop 14 256 0 0 0 0 0
+Wings: /drop 14 257 0 0 0 0 0
+Weapon B: /drop 14 258 0 0 0 0 0
+Weapon A: /drop 14 259 0 0 0 0 0
+Weapon S: /drop 14 261 0 0 0 0 0
+Weapon X: /drop 14 262 0 0 0 0 0
+
+Formaty a vazby overeny offline. Nahledy jsou rendery mimo hru;
+barvu, velikost a natoceni je nutne potvrdit primo v MU.
