@@ -1,0 +1,29 @@
+{
+  "source_sha256": "4157d579d89aacb61a450ade0c2e809d7e8eeb786c5ae40b0beb86bfb08369bc",
+  "output_sha256": "9867c6aeb7fb5bc092c3b38b61d084caa1d91c0d93809e5c93e485e4fe3f8303",
+  "changed_records": [
+    1000,
+    1001,
+    1002,
+    1003,
+    1004,
+    1005,
+    1006,
+    1007,
+    1008
+  ],
+  "new_items": {
+    "253": "Jewel of Excellent B",
+    "254": "Jewel of Excellent A",
+    "255": "Jewel of Excellent S",
+    "256": "Jewel of Excellent X",
+    "257": "Jewel of Excellent Wings",
+    "258": "Jewel of Excellent Weapon B",
+    "259": "Jewel of Excellent Weapon A",
+    "261": "Jewel of Excellent Weapon S",
+    "262": "Jewel of Excellent Weapon X"
+  },
+  "checksum_verified": true,
+  "all_other_records_unchanged": true,
+  "game_test": "pending"
+}

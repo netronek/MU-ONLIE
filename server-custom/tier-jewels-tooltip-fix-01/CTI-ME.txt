@@ -1,0 +1,15 @@
+﻿OPRAVA TOOLTIPU NOVYCH TIER JEWELU - TEST 01
+
+Na DOMACIM PC:
+1. Uplne zavri hru.
+2. Ve slozce hry otevri Data\Local\Eng.
+3. Puvodni itemtooltip_eng.bmd prejmenuj na itemtooltip_eng.bmd.bak.
+4. Z tohoto balicku zkopiruj itemtooltip_eng.bmd do Data\Local\Eng.
+5. Spust hru primo pres main.exe a zkontroluj Jewel of Excellent B.
+
+Soubor ItemTooltip.bmd nemen. Server ani main.premium se touto opravou nemeni.
+Navrat: zavri hru, odstran novy soubor a vrat zalohovanemu souboru puvodni nazev.
+
+Pridano 9 zaznamu podle funkcniho puvodniho Excellent jewelu.
+Puvodnich 8192 pozic zachovano, zmeneno pouze 9 prazdnych zaznamu
+a prepocitan kontrolni soucet. Overeno offline; overeni ve hre probiha.
