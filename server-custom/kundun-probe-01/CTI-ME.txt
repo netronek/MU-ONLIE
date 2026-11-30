@@ -1,0 +1,21 @@
+﻿KUNDUN - POUZE DIAGNOSTIKA ZABITI
+
+Na serveru rozbal do C:\Tools\AternixKundunProbe01.
+PowerShell jako spravce:
+Get-ChildItem 'C:\Tools\AternixKundunProbe01' -Filter '*.ps1' | Unblock-File
+& 'C:\Tools\AternixKundunProbe01\PripravitDiagnostiku.ps1'
+
+Pak v BEZNEM GameServeru Reload Script (nikoliv Reload Monster).
+Zabij Kunduna a vyfot hlasku KUNDUN DIAG ve hre.
+Log: C:\MU ONLINE\MuServer_Season_6_Update_42\Data\Script\KundunDropProbe.log
+Pokud hlaska neni, posli obsah tohoto logu; pokud log neexistuje, napis to.
+
+Skript jen sleduje OnMonsterDie z tveho TemplateScript.lua, cte ID/mapu,
+zobrazuje diagnostiku zabijejici postave a zapisuje log.
+Nema volani pro vytvareni/mazani itemu a nemeni pravidla dropu.
+Puvodni ScriptMain.lua zalohuje a na konec prida jeden require.
+Puvodni ScriptMain neni soucasti verejneho balicku.
+
+Odebrani: jako spravce spust OdebratDiagnostiku.ps1 ze stejne slozky
+a potom Reload Script. Pozdejsi zmeny ScriptMain automaticky neprepisuje.
+Lua chovani testovano v simulaci; skutecne nativni vazby potvrdi test ve hre.
