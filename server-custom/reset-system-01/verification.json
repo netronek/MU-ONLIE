@@ -1,0 +1,35 @@
+{
+  "status": "offline tests passed; in-game acceptance required",
+  "lua_runtime_tested": "Lua 5.4 using Lua 5.3-compatible syntax; server exports confirmed by user Lua 5.3 log",
+  "policy_states_tested": 504,
+  "game_logic_tests": [
+    "async native response before/after command-done",
+    "50/100/150/200 caps and three GR bases",
+    "no duplicate GP or Zen mutation by Lua",
+    "7 class default stats",
+    "journal recovery across login/reload and interrupted rename",
+    "allocated stats preserved on login",
+    "legacy characters and object index reuse",
+    "native failure, missing write access, argument and level guards",
+    "100000 point cap"
+  ],
+  "powershell_tested": "PowerShell 7.4.6 on Linux with copies of supplied configurations",
+  "installation_tests": [
+    "prepare leaves live fixture unchanged",
+    "13 targets installed",
+    "missing CS keys added under correct INI section",
+    "unrelated settings and ANSI bytes preserved",
+    "edited files prevent rollback",
+    "byte-exact restoration; gameplay journals preserved"
+  ],
+  "table_tests": [
+    "200 reset ranges, unchanged existing prices, all point rates 300",
+    "normal EXP 300/450 and master EXP multiplier 100%"
+  ],
+  "not_tested": [
+    "actual Louis EXE command/DS bridge behavior",
+    "in-game client refresh and logout persistence",
+    "Windows PowerShell 5.1 and Windows process detection",
+    "in-game EXP gain including other bonuses"
+  ]
+}

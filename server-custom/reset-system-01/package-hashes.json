@@ -1,0 +1,16 @@
+{
+  "Spolecne.ps1": "30d7b7d44f354b82305010c74bb994912dcf96e614838d1e32d8456a2f16e3b9",
+  "Obnovit.ps1": "35906831664c886e022ec7d63b8675edf5f3d11356c796b1dbaa921e96c4b5f6",
+  "settings-patch.json": "c13605ec22d051216659fdb510ef2f1d86c81edce134cd55751a9d480d43b892",
+  "verification.json": "7689aa7239d7eedc20798444b21425b811f3e10c7b719a862d68cc861dcdc4dc",
+  "plan.json": "aed32d4aa52171baf58a1c68cf8373bebd0c19bcb5a0f15b562596376c09c799",
+  "Aktivovat.ps1": "d6d160b190e71e9911e540e33b215188a62b1812efceb7a7825c8c105b7f81d5",
+  "CTI-ME.txt": "a94e841c6c5bda8cd4535dfa5e002c016db434854374874d8db80668199de2e1",
+  "Pripravit.ps1": "a94f0a7bad943ad669451f435e862ca3ca9debec1d067282e47d2bdab9eb3584",
+  "files/ResetTable.txt": "f05c29e641cf04e8239299f8998760a6e3bb605793e8b119458dad05a96d7500",
+  "files/ExperienceTable.txt": "fddcb959bc3ae360df05c2c65fac484f84759db1c910e68627962a550651bdfb",
+  "files/MasterResetTable.txt": "987a0f3d310bf200a2f8531d168adf4bb3cdc831b0ac83f06161ac8e32b4efb3",
+  "files/Script/Scripts/AternixResetPolicy.lua": "64960f9c0e023ee91dbf3787e11878203fe8c2954e1b8e569d80bb83af01456d",
+  "files/Script/Scripts/AternixResetSystem.lua": "41f382893a0dfd3e15a85aaad4dcfc339ffa093f367c44b44c5de6e7710fc604",
+  "files/Script/Scripts/AternixResetConfig.lua": "5ce05554c650ac96145071493ab225297d664fa07b47ca6cac46f509a2c6959d"
+}

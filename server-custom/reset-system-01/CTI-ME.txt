@@ -1,0 +1,85 @@
+ATERNIX RESET SYSTEM 01 - BALICEK PRO KONTROLOVANY TEST VE HRE
+
+PRAVIDLA
+0 GR: 50 resetu -> /mreset -> 1 GR, 0 resetu, zaklad 10000 bodu.
+1 GR: 100 resetu -> /mreset -> 2 GR, 0 resetu, zaklad 20000 bodu.
+2 GR: 150 resetu -> /mreset -> 3 GR, 0 resetu, zaklad 40000 bodu.
+3 GR: poslednich 200 resetu. Dalsi GR neni mozny.
+300 bodu za kazdy aktualni reset. ZAKLADY ZA GR SE NESCITAJI.
+Po resetu/GR se rozdelene staty vrati na zaklady classy a hrac dostane
+cely narok k novemu rozdeleni, nikoli novou odmenu navic ke starym statum.
+Full: 40000 + 200*300 = 100000 ROZDELITELNYCH bodu.
+Prirozene startovni staty classy jsou navic; neodecitaji se z teto castky.
+Cela cesta vyzaduje 500 resetu (50+100+150+200).
+Reset i GR vyzaduji zakladni level 400; po provedeni level 1.
+
+BODY Z LEVELU
+Vychozi varianta zachovava bezne levelove body behem postupu, do stropu
+100000. Pri full stavu 3 GR + 200 resetu uz dalsi normalni level body
+nepridava. Novy reset/GR vzdy znovu nastavi zakladGR + reset*300.
+Zisk z questu apod. nesmi prekrocit celkovy strop 100000.
+Existujici postavy se hromadne nemigruji ani neresetuji pri instalaci.
+System je zacne spravovat az po jejich dalsim skutecne provedenem resetu/GR.
+Alternativa je KeepLevelPoints=false v files/Script/Scripts/AternixResetConfig.lua;
+TA MUSI BYT PRIPRAVENA V NOVEM BALICKU S AKTUALNIMI KONTROLNIMI SOUCTY.
+Needituj instalacni soubory po Pripravit.ps1.
+
+CO SE MENI A CO ZUSTAVA
+- Normalni zakladni EXP 300x; od 3 GR 150% tabulkovy nasobek -> 450x.
+- Master EXP zustava podle puvodniho Common.dat (v dodanem souboru 200x).
+- Puvodni party, mapove a predmetove EXP bonusy zustavaji; skutecny zisk
+  muze byt vyssi nez zakladni nasobek.
+- Ceny resetu do 100 zachovany; od 101 do 200 posledni sazba 120 milionu Zen.
+- Nativni cena GR a ostatni denni/tydenni/mesicni limity se zachovavaji.
+- Nativni odmena zustava (v dodanem nastaveni 10 GP za reset).
+  Lua nepridava zadne dalsi GP.
+- Questy, evoluce, naucene skilly a master skill tree se GR nemazou.
+- Auto-reset a klientsky reset/GR button jsou pro tuto verzi vypnute.
+  Pouzivaji se rucni /reset a /mreset, na nichz je overena kontrolni cesta.
+- Existing ScriptMain.lua zustava zachovan a pouze se pripoji novy modul.
+  Custom jewely zustavaji nactene. Drivejsi cteci diagnostika muze zustat.
+
+INSTALACE NA SERVEROVEM PC
+1. Rozbal slozku AternixResetSystem01 do C:\Tools.
+2. V PowerShellu:
+   Get-ChildItem 'C:\Tools\AternixResetSystem01' -Recurse -Filter '*.ps1' | Unblock-File
+   & 'C:\Tools\AternixResetSystem01\Pripravit.ps1'
+   Tento krok jen pripravi nove soubory a zalohy mimo Data. Hra se nemeni.
+3. Standardne odhlas hrace a UKONCI GameServer I GameServerCS.
+   Je to potreba i pro zruseni drive zapnutych nativnich auto-resetu.
+   DataServer ani databazi skripty nemeni a samy zadne procesy nevypinaji.
+4. Spust:
+   & 'C:\Tools\AternixResetSystem01\Aktivovat.ps1'
+5. Znovu spust GameServer a GameServerCS obvyklym zpusobem.
+6. Over Data\Script\AternixResetSystem.log: oba servery maji START ready=true.
+   Pokud je ready=false nebo ERROR, nepokracuj v resetovani a posli log.
+7. Otestuj nejprve jedinou testovaci postavu; ne hromadne vsechny hrace.
+
+PRVNI TEST
+- Postava na levelu 400 s dostatkem Zen pouzije /reset bez parametru.
+- Reset se zvysi presne o 1, level je 1, staty jsou k novemu rozdeleni.
+- Pri 0 GR a 1 resetu ma dostat 300 bodu, pri 1 GR + 1 resetu 10300 atd.
+- GP vzroste presne o puvodnich 10, Zen se strhne pouze jednou.
+- Rozdel cast bodu, odhlas se a znovu prihlas: pocet resetu i rozdeleni zustanou.
+- Dalsi prikaz reset behem zpracovani predchoziho je zablokovan.
+- Na hranici 50/100/150 uz /reset nejde, ale /mreset na levelu 400 ano.
+- Pocitadla se nepricitaji ani nevraceji skriptem; provadi je nativni server.
+- Otestuj aktualizaci klientova okna statu a porovnej EXP na stejnem
+  monstru za stejnych podminek (solo, mapa, level, premium/predmety).
+
+OVERENI A OMEZENI
+Offline testy prosly pro oba rezimy levelovych bodu, vsechny hranice GR,
+asynchronni dokonceni, opakovane udalosti bez dalsich odmen, obnovu po
+prihlaseni, 7 class, celkovy strop, chybu zapisu a obnovu konfigurace.
+Instalator i navrat byly skutecne spusteny v PowerShellu 7 na Linuxu
+nad kopiemi dodanych souboru. Windows PowerShell 5.1 ani skutecny Louis
+EXE zde k dispozici nejsou: realny pruchod /reset, zobrazovani a ulozeni
+jsou prvni kontrola na serveru. Nativni exporty byly potvrzeny tvym logem.
+
+NAVRAT
+Ukonci GameServer i GameServerCS a spust Obnovit.ps1; pak servery spust.
+Obnoveni vraci konfigurace bajtove do puvodniho stavu. Zastavi se, pokud
+jsi nektery cilovy soubor mezitim rucne upravil.
+Jiz provedene resety/GR, GP ani body postav se navratem konfigurace NEVRACEJI.
+Stavove soubory jednotlivych postav v Data\Script\AternixResetState se
+uchovavaji pro korektni obnovu; nemaz je pri behu noveho systemu.

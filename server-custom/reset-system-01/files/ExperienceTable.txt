@@ -1,0 +1,7 @@
+// Normal levels 1..399: 300x base, GR3 multiplier 150% => 450x.
+// First row preserves the existing master EXP rate at level 400.
+//MinLevel MaxLevel MinMasterLevel MaxMasterLevel MinReset MaxReset MinMasterReset MaxMasterReset ExperienceRate
+400 61000 0 61000 0 200 0 3 100
+1 399 0 61000 0 200 0 2 100
+1 399 0 61000 0 200 3 3 150
+end
