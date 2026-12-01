@@ -1,0 +1,13 @@
+{
+  "purpose": "read-only Lua API discovery; not a reset deployment",
+  "lua_syntax": "checked with Lua 5.4",
+  "mock_test": "passed: zero native function calls",
+  "windows_powershell": "reviewed; not executed on Windows",
+  "sha256": {
+    "PripravitDiagnostiku.ps1": "6c795a967fad81b1c2ac7aa87f75c277898b177978681243d4cc29ca67d410fd",
+    "VypsatVysledek.ps1": "7bc6a33c36785d6f409a62319fd297e55654689fc9799c963d63b86b63142c36",
+    "CTI-ME.txt": "d3a2ccb835f3fc0ada9f49d02d86d6f6b5cf598e379c1430171b45b9bc1370c7",
+    "OdebratDiagnostiku.ps1": "d67fd83b72499dcb113dcef9cf61a971c4eda2b5db81beeb39fd5845b40d299a",
+    "files/AternixResetProbe.lua": "1bc0ee9b0cc5e34aea3586eb6e750a87e1c6b5a6fb1af6ba4afaa967e4528827"
+  }
+}

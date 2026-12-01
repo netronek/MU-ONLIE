@@ -1,0 +1,17 @@
+ATERNIX - READ-ONLY RESET API DISCOVERY 01
+
+This is a diagnostic only, NOT the reset-system installation.
+It enumerates Lua function names. It does not call native game functions.
+No reset, GR, stat, experience, item, SQL, price, or reward changes.
+It preserves ScriptMain and its existing jewel module.
+
+1. Extract this folder under C:\Tools\AternixResetProbe01.
+2. Run PripravitDiagnostiku.ps1 on the Windows server.
+3. In the normal GameServer, run Reload Script.
+4. Run VypsatVysledek.ps1 and send its output / AternixResetProbe.log.
+No test reset or character login is necessary.
+
+OdebratDiagnostiku.ps1 restores the exact original ScriptMain bytes and
+removes only the diagnostic module. Run Reload Script after removing.
+It stops if those files changed in the meantime, preserving later edits.
+Backups are outside Data under C:\Tools\AternixResetProbeBackups.
