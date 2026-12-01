@@ -1,0 +1,37 @@
+ATERNIX RESET PROGRESSION - 450 LIFETIME RESETS
+
+Stages:
+0 GR: 75 resets -> 1 GR; base 10000 points.
+1 GR: 100 resets -> 2 GR; base 20000 points.
+2 GR: 125 resets -> 3 GR; base 40000 points.
+3 GR: 150 resets -> full; no further GR.
+Points per reset: 300 at GR0/1/2, 400 at GR3.
+After last reset in each stage: 22500 / 40000 / 57500 / 100000 points.
+GR bases replace each other, not accumulate. Full: 40000+150*400=100000.
+Total lifetime resets: 75+100+125+150=450.
+Normal EXP remains 300x at GR0-2 and 450x at GR3.
+
+This targets an existing Active reset-system installation with Fix02 installed.
+It works whether or not the earlier first-GR-at-75 patch was already applied.
+It replaces only the Lua policy and the sandbox-compatible reset module,
+and changes the native first-GR minimum to 75 and native reset ceiling to 150
+in both GameServer Command configurations. All other config bytes are retained.
+It creates backups and updates the existing rollback receipt.
+No counters or stats are directly changed by the PowerShell installer.
+The Lua module applies the new point entitlement to managed characters.
+No SQL, Zen, coin, item requirement or EXP configuration changes are made.
+
+1. Extract AternixReset450 into C:\Tools.
+2. Unblock and run Nastavit.ps1.
+3. In BOTH GameServer windows: Reload Command, then Reload Script.
+   Do not issue reset/GR commands during the brief update.
+4. Check AternixResetSystem.log for START ready=true after both reloads.
+5. At GR3 + 1 reset the entitlement is now 40400; at GR3 + 150 it is 100000.
+Full-state level-point suppression and the full-state message now use the
+policy limit, avoiding the earlier hardcoded ceiling of 200.
+
+Validation: both level-point policies, all phase boundaries, 454 progression
+states, full 450-reset route, 7 class defaults, journal recovery without os APIs,
+no duplicate native rewards, native-vs-script point reconciliation, targeted
+PowerShell patch, repeated execution, receipt hashes, and later-edit protection.
+In-game acceptance of this new progression is still to be checked after reload.
