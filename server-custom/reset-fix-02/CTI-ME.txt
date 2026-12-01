@@ -1,0 +1,28 @@
+ATERNIX RESET FIX 02
+
+Confirmed in the user's native SCRIPT_LOG:
+  attempt to call a nil value (field 'remove')
+The Louis Lua sandbox does not export os.remove.
+
+This repair replaces ONLY AternixResetSystem.lua and updates its checksum
+in the existing Active installation receipt, preserving Obnovit.ps1.
+It removes diagnostic wrappers and all os.remove/rename/date dependencies.
+No rule, stat, counter, GP, Zen, price or EXP changes are made by this repair.
+Journals now alternate between .txt.0 and .txt.1, with sequence numbers and
+read-back validation. Interrupted writes leave the previous complete record.
+Abandoned operations get a tombstone record; no file deletion is necessary.
+Legacy journal reads are retained. The harmless write-test file stays in place.
+
+1. Extract AternixResetFix02 under C:\Tools.
+2. Unblock and run Opravit.ps1.
+3. In the normal GameServer select Reload Script.
+4. Check Data\Script\AternixResetSystem.log for START ready=true.
+   The same message also goes through LogColor to the native SCRIPT_LOG.
+5. Do not test /reset until ready=true is confirmed.
+The CS server is still kept off during this check.
+
+Tests: both level-point policies; all progression boundaries; 7 classes;
+async responses, failed writes, no duplicate GP, login recovery, cancellation,
+truncated inactive journal slot, all with os.remove/rename/date absent.
+Lua 5.4 test harness uses Lua 5.3-compatible syntax. Actual server still needs
+the ready=true check and a controlled single-character reset/relogin test.

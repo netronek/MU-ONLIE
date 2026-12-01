@@ -1,0 +1,7 @@
+{
+  "confirmed_engine_error": "attempt to call a nil value (field 'remove')",
+  "engine_unsupported_OS_dependencies_removed": true,
+  "logic_tests": "passed with os.remove, os.rename, os.date nil",
+  "powerShell_fix_test": "passed on Linux fixture, original module and receipt backed up, payload hash verified, receipt updated, later edits protected",
+  "in_game_verification": "pending ready=true and reset/relogin"
+}

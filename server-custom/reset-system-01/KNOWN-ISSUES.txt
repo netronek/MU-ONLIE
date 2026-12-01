@@ -1,0 +1,6 @@
+The original System 01 requires Reset Fix 02 before testing resets on this Louis server.
+A native log confirmed os.remove is not exposed by the Lua sandbox.
+Fix 02 removes os.remove/rename/date dependencies and installs alternating journals.
+Download: downloads/AternixMU_Reset_Fix_02.zip
+Fix is for an existing Active System 01 installation; it preserves the rollback receipt.
+Do not treat a Loader Load line as readiness; verify START ready=true after Reload Script.
