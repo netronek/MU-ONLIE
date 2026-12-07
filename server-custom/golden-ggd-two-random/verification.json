@@ -1,0 +1,36 @@
+{
+  "changed_only": "3 manager rows and 2 spawn rows added; all original bytes retained",
+  "groups": [
+    17,
+    19
+  ],
+  "group_bound_checked": "0..19 (reference MAX_INVASION_RESPAWN_GROUP=20)",
+  "outcomes": [
+    {
+      "group17_map": 37,
+      "group19_map": 37,
+      "kanturu": 2,
+      "raklion": 0
+    },
+    {
+      "group17_map": 37,
+      "group19_map": 57,
+      "kanturu": 1,
+      "raklion": 1
+    },
+    {
+      "group17_map": 57,
+      "group19_map": 37,
+      "kanturu": 1,
+      "raklion": 1
+    },
+    {
+      "group17_map": 57,
+      "group19_map": 57,
+      "kanturu": 0,
+      "raklion": 2
+    }
+  ],
+  "reference": "EmuServersMu/MuEmuOpenSource InvasionManager SetState_START/SetMonster",
+  "in_game": "pending reload and test"
+}
