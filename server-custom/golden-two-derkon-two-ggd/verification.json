@@ -1,0 +1,20 @@
+{
+  "derkon_count": 2,
+  "derkon_maps": [
+    0,
+    2,
+    3,
+    51
+  ],
+  "GGD_count": 2,
+  "GGD_maps": [
+    37,
+    57
+  ],
+  "independent_combined_choices_verified": 64,
+  "total_gold_monsters": 69,
+  "group_indices": "0..19",
+  "fixed_map_merge": "Titan and Soldier share Devias group 1; counts remain 5 each",
+  "preserved": "all non-Golden manager rows, schedules, durations and other spawn rows",
+  "in_game": "pending reload and new invasion"
+}

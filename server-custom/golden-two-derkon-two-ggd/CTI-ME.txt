@@ -1,0 +1,25 @@
+Golden invasion: 2 independently randomized Derkon + 2 independently randomized GGD.
+
+Derkon (79): two independent choices among Lorencia (0), Devias (2), Noria (3), Elbeland (51).
+Each Derkon has a 25% map choice; both may choose the same map.
+GGD (501): two independent choices among Kanturu 1 (37) and Raklion (57).
+Other gold counts remain unchanged. Total gold monsters: 69 per invasion.
+Schedules, 30-minute duration, disabled Santa, Erohim and other invasions preserved.
+
+Backup and replace:
+Data\Event\InvasionManager.dat
+Data\MonsterSetBase\Invasion\InvasionSetBase.txt
+
+After the current invasion ends, in the normal GameServer:
+Reload Monster, then Reload Event. Reload Monster also refreshes other monster spawns.
+Verify on a NEW Golden invasion: expected Derkon 0/2 and GGD 0/2.
+The already-running invasion is not a valid test of newly loaded spawn rules.
+
+Implementation: all reference group slots 0..19 were already used. Titan and Soldier
+share the existing fixed Devias group, retaining 5 of each and identical rules.
+The freed group 2 provides the second independent Derkon roll with Value=1.
+Groups 17 and 19 for the two GGD remain unchanged.
+
+Verified: 64 combinations of the Derkon and GGD map choices; every choice yields
+2 Derkon, 2 GGD and unchanged quantities for all other gold classes.
+In-game verification remains to be done after reload and a new invasion.
