@@ -1,0 +1,22 @@
+GOLDEN INVASION GP REWARDS
+
+Budge Dragon / Titan / Soldier / Goblin: 5 GP
+Vepar / Wheel / Rabbit: 10 GP
+Lizard King / Tantalos: 15 GP
+Dark Knight / Devil / Stone Golem / Crust: 15 GP
+Satyros / Twin Tail / Iron Knight / Napin: 20 GP
+Derkon: 25 GP
+Great Golden Dragon: 50 GP
+
+Backup Data\EventItemBagManager.txt, replace it, then use Reload EventItemBag
+in the normal GameServer. No client patch or invasion spawn change is needed.
+Only Coin3 was changed on the 19 gold-monster rows. All other columns,
+including Coin1/Coin2, TopHitCount, bag routing and comments are preserved.
+All rows were validated to have exactly 11 columns and unique bag indices.
+
+For the current 69-monster setup (2 Derkon + 2 GGD), sum of the configured
+rates is 910 GP if each monster produces exactly one reward. This is not a
+verified payout ceiling: existing TopHitCount/native recipient rules remain.
+In particular Golden Napin retains its original TopHitCount=3.
+Validate the actual GP increment after one test kill before treating the
+nominal sum as the total paid across players.

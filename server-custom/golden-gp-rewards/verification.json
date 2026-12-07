@@ -1,0 +1,168 @@
+{
+  "modified_rows": 19,
+  "modified_column": "Coin3 only",
+  "validated_columns_per_row": 11,
+  "unmodified_columns_and_comments": "byte-exact",
+  "requested_GP_rates": {
+    "43": 5,
+    "53": 5,
+    "54": 5,
+    "78": 5,
+    "81": 10,
+    "83": 10,
+    "502": 10,
+    "80": 15,
+    "82": 15,
+    "493": 15,
+    "494": 15,
+    "495": 15,
+    "496": 15,
+    "497": 20,
+    "498": 20,
+    "499": 20,
+    "500": 20,
+    "79": 25,
+    "501": 50
+  },
+  "nominal_total_for_69_monsters_one_reward_each": 910,
+  "existing_TopHitCount_override": {
+    "Golden Napin": 3
+  },
+  "distribution_note": "Existing recipient selection rules are retained; actual total GP across all players depends on TopHitCount/native reward handling.",
+  "changes": [
+    {
+      "bag_index": 108,
+      "monster_class": 43,
+      "GP_before": 0,
+      "GP_after": 5,
+      "TopHitCount_preserved": "*"
+    },
+    {
+      "bag_index": 109,
+      "monster_class": 78,
+      "GP_before": 0,
+      "GP_after": 5,
+      "TopHitCount_preserved": "*"
+    },
+    {
+      "bag_index": 110,
+      "monster_class": 54,
+      "GP_before": 0,
+      "GP_after": 5,
+      "TopHitCount_preserved": "*"
+    },
+    {
+      "bag_index": 111,
+      "monster_class": 53,
+      "GP_before": 0,
+      "GP_after": 5,
+      "TopHitCount_preserved": "*"
+    },
+    {
+      "bag_index": 112,
+      "monster_class": 79,
+      "GP_before": 0,
+      "GP_after": 25,
+      "TopHitCount_preserved": "*"
+    },
+    {
+      "bag_index": 113,
+      "monster_class": 80,
+      "GP_before": 0,
+      "GP_after": 15,
+      "TopHitCount_preserved": "*"
+    },
+    {
+      "bag_index": 114,
+      "monster_class": 81,
+      "GP_before": 0,
+      "GP_after": 10,
+      "TopHitCount_preserved": "*"
+    },
+    {
+      "bag_index": 115,
+      "monster_class": 82,
+      "GP_before": 0,
+      "GP_after": 15,
+      "TopHitCount_preserved": "*"
+    },
+    {
+      "bag_index": 116,
+      "monster_class": 83,
+      "GP_before": 0,
+      "GP_after": 10,
+      "TopHitCount_preserved": "*"
+    },
+    {
+      "bag_index": 117,
+      "monster_class": 502,
+      "GP_before": 0,
+      "GP_after": 10,
+      "TopHitCount_preserved": "*"
+    },
+    {
+      "bag_index": 118,
+      "monster_class": 493,
+      "GP_before": 0,
+      "GP_after": 15,
+      "TopHitCount_preserved": "*"
+    },
+    {
+      "bag_index": 119,
+      "monster_class": 494,
+      "GP_before": 0,
+      "GP_after": 15,
+      "TopHitCount_preserved": "*"
+    },
+    {
+      "bag_index": 120,
+      "monster_class": 495,
+      "GP_before": 0,
+      "GP_after": 15,
+      "TopHitCount_preserved": "*"
+    },
+    {
+      "bag_index": 121,
+      "monster_class": 496,
+      "GP_before": 0,
+      "GP_after": 15,
+      "TopHitCount_preserved": "*"
+    },
+    {
+      "bag_index": 122,
+      "monster_class": 497,
+      "GP_before": 0,
+      "GP_after": 20,
+      "TopHitCount_preserved": "*"
+    },
+    {
+      "bag_index": 123,
+      "monster_class": 498,
+      "GP_before": 0,
+      "GP_after": 20,
+      "TopHitCount_preserved": "*"
+    },
+    {
+      "bag_index": 124,
+      "monster_class": 499,
+      "GP_before": 0,
+      "GP_after": 20,
+      "TopHitCount_preserved": "*"
+    },
+    {
+      "bag_index": 125,
+      "monster_class": 500,
+      "GP_before": 0,
+      "GP_after": 20,
+      "TopHitCount_preserved": "3"
+    },
+    {
+      "bag_index": 126,
+      "monster_class": 501,
+      "GP_before": 0,
+      "GP_after": 50,
+      "TopHitCount_preserved": "*"
+    }
+  ],
+  "in_game": "pending Reload EventItemBag and kill test"
+}
