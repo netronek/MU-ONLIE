@@ -1,0 +1,20 @@
+SAPI QUEEN (monster 560) - ONE RANDOM JEWEL BUNDLE PER KILL
+
+Bless, Soul, Chaos, Life, Creation, Harmony: 10, 20 or 30 pieces.
+Guardian: 10 only.
+One item, 100% item-drop rate, no Ancient option, no GP reward added.
+Each jewel type is one item-pool entry; the type is chosen first, then its level.
+Level 0/1/2 corresponds to 10/20/30 pieces. Guardian always uses level 0.
+
+1. Back up Data\EventItemBagManager.txt.
+2. Put 168 - Sapi Queen.txt into Data\EventItemBag\Monster.
+3. Append the SINGLE row from ADD-EventItemBagManager.txt before the final end
+   in your CURRENT EventItemBagManager.txt. Do not replace the entire manager
+   with the ADD file; it is only an additional row.
+4. Index 168 and monster 560 were unused in the last supplied manager.
+   If you have added either since then, do not add a duplicate; send that file.
+5. In normal GameServer select Reload EventItemBag.
+6. Test a real Sapi Queen kill. No Medusa bag or invasion spawn change is needed.
+
+This controls only the helper monster's reward. It does not enable helper spawns
+or change Medusa's own drop. Actual summoned-helper drop handling needs a game test.

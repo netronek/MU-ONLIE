@@ -1,0 +1,48 @@
+{
+  "bag_index": 168,
+  "monster_class": 560,
+  "item_rate": 100,
+  "item_count": 1,
+  "item_types": {
+    "30": "Bundled Jewel of Bless",
+    "31": "Bundled Jewel of Soul",
+    "136": "Bundled Jewel of Life",
+    "137": "Bundled Jewel of Creation",
+    "138": "Bundled Jewel of Guardian",
+    "140": "Bundled Jewel of Harmony",
+    "141": "Bundled Jewel of Chaos"
+  },
+  "ranges": {
+    "30": [
+      0,
+      2
+    ],
+    "31": [
+      0,
+      2
+    ],
+    "141": [
+      0,
+      2
+    ],
+    "136": [
+      0,
+      2
+    ],
+    "137": [
+      0,
+      2
+    ],
+    "140": [
+      0,
+      2
+    ],
+    "138": [
+      0,
+      0
+    ]
+  },
+  "manager_columns": 11,
+  "new_mapping_only": "existing gold GP rewards and other manager rows not replaced",
+  "in_game": "pending actual helper kill"
+}
